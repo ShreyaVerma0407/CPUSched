@@ -1,0 +1,4 @@
+build/
+*.class
+*.txt.bak
+.DS_Store
